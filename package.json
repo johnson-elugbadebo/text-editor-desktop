@@ -1,0 +1,20 @@
+{
+  "name": "text-editor",
+  "author": "Johnson Elugbadebo",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Text editor application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron . --trace-deprecation",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "packageManager": "yarn@4.10.3",
+  "devDependencies": {
+    "electron": "^38.2.2"
+  },
+  "volta": {
+    "node": "22.20.0",
+    "yarn": "4.10.3"
+  }
+}
